@@ -1,0 +1,28 @@
+{
+  "name": "docconnect-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DocConnect - Cross-Platform Online Doctor Appointment Platform (Single Codebase Mobile + Express Backend)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "start:server": "npm --prefix apps/server run dev",
+    "start:mobile": "npm --prefix apps/mobile run start",
+    "build:server": "npm --prefix apps/server run build",
+    "prisma:generate": "npm --prefix apps/server run prisma:generate",
+    "prisma:migrate": "npm --prefix apps/server run prisma:migrate",
+    "lint": "npm --prefix apps/server run lint && npm --prefix apps/mobile run lint"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "express",
+    "prisma",
+    "telemedicine",
+    "agora",
+    "stripe"
+  ],
+  "author": "DocConnect Team",
+  "license": "MIT"
+}
